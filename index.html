@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aurelo — Atelier de Luz · Projeto demonstrativo</title>
+<meta name="description" content="Aurelo é uma marca fictícia de iluminação autoral, criada como projeto demonstrativo de design e desenvolvimento web. Nenhuma operação comercial real.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+
+<!-- TOP: faixa demonstrativa + header -->
+<div class="top" id="top">
+  <div class="demo-bar" role="note">
+    <span class="dot" aria-hidden="true"></span>
+    <p>Projeto demonstrativo — marca fictícia — sem operações comerciais reais</p>
+  </div>
+  <header class="header">
+    <div class="wrap header__in">
+      <a href="#inicio" class="logo" aria-label="Aurelo — início">
+        <svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="12" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M13 1a12 12 0 0 1 0 24z" fill="currentColor"/></svg>
+        <span>Aurelo</span>
+      </a>
+      <nav class="nav" id="nav" aria-label="Principal">
+        <ul>
+          <li><a href="#credibilidade">Marca</a></li>
+          <li><a href="#colecao">Coleção</a></li>
+          <li><a href="#diferenciais">Diferenciais</a></li>
+          <li><a href="#atelier">Atelier</a></li>
+          <li><a href="#depoimentos">Relatos</a></li>
+          <li><a href="#faq">Dúvidas</a></li>
+        </ul>
+        <a href="#contato" class="btn btn--accent nav__cta">Agendar visita fictícia</a>
+      </nav>
+      <button class="burger" id="burger" aria-expanded="false" aria-controls="nav" aria-label="Abrir menu"><span></span><span></span></button>
+    </div>
+  </header>
+</div>
+
+<main id="conteudo">
+
+<!-- HERO -->
+<section class="hero" id="inicio" aria-labelledby="hero-title">
+  <div class="glow" aria-hidden="true"></div>
+  <div class="wrap hero__grid">
+    <div class="hero__text">
+      <p class="eyebrow reveal">Iluminação autoral · Coleção Solstício</p>
+      <h1 id="hero-title" class="reveal">A casa <em>também</em> tem hora de brilhar.</h1>
+      <p class="lead reveal">Luminárias de vidro soprado e latão escovado, desenhadas para transformar o fim de tarde em um ritual. Luz quente, silenciosa e feita para durar gerações.</p>
+      <div class="hero__cta reveal">
+        <a href="#colecao" class="btn btn--accent">Explorar a coleção</a>
+        <a href="#atelier" class="btn btn--ghost">Conhecer o atelier</a>
+      </div>
+      <p class="hero__note reveal"><span aria-hidden="true">※</span> Marca fictícia criada para portfólio. Produtos e preços são ilustrativos.</p>
+    </div>
+    <div class="hero__visual">
+      <figure class="arch reveal">
+        <img src="img/hero.jpg" width="928" height="1152" alt="Luminária pendente de vidro opalino acesa sobre aparador de nogueira, em sala de parede verde" fetchpriority="high">
+      </figure>
+      <div class="ring" aria-hidden="true">
+        <svg viewBox="0 0 120 120"><defs><path id="c" d="M60 60m-46 0a46 46 0 1 1 92 0a46 46 0 1 1-92 0"/></defs><text><textPath href="#c">PROTÓTIPO DEMONSTRATIVO · MARCA FICTÍCIA · </textPath></text></svg>
+        <i></i>
+      </div>
+      <aside class="chip reveal" aria-label="Destaque do hero">
+        <img src="img/p1.jpg" width="928" height="1152" alt="Luminária de mesa esférica Sol Baixo" loading="lazy">
+        <div><small>Em destaque</small><strong>Sol Baixo</strong><span>R$ 1.890 <em>· preço ilustrativo</em></span></div>
+      </aside>
+      <p class="vert" aria-hidden="true">Edição 01 — 2026</p>
+    </div>
+  </div>
+</section>
+
+<!-- CREDIBILIDADE -->
+<section class="cred" id="credibilidade" aria-labelledby="cred-title">
+  <div class="wrap">
+    <div class="cred__head">
+      <h2 id="cred-title" class="reveal">Luz pensada como <em>arquitetura</em>, não como acessório.</h2>
+      <p class="reveal">Quatro princípios guiam cada peça da marca fictícia Aurelo — e servem de exemplo de como indicadores podem ser comunicados com clareza.</p>
+    </div>
+    <ul class="stats">
+      <li class="reveal"><b data-count="2700" data-suffix="K">2700K</b><span>Temperatura de cor quente em toda a coleção</span></li>
+      <li class="reveal"><b data-count="97" data-suffix="+">97+</b><span>Índice de reprodução de cor (IRC) de referência</span></li>
+      <li class="reveal"><b data-count="30" data-suffix=" anos">30 anos</b><span>Vida útil estimada dos componentes</span></li>
+      <li class="reveal"><b data-count="100" data-suffix="%">100%</b><span>Vidro soprado e acabado à mão no atelier</span></li>
+    </ul>
+    <p class="disclaimer">Indicadores fictícios, usados apenas para demonstração. Não representam certificações, medições ou fatos reais.</p>
+  </div>
+</section>
+
+<!-- PRODUTOS -->
+<section class="shop" id="colecao" aria-labelledby="shop-title">
+  <div class="wrap">
+    <div class="shop__head">
+      <div>
+        <p class="eyebrow">Coleção Solstício · 5 peças fictícias</p>
+        <h2 id="shop-title">Cinco formas de acender a noite.</h2>
+      </div>
+      <div class="filters" role="group" aria-label="Filtrar por categoria">
+        <button class="is-on" data-filter="todos" aria-pressed="true">Todas</button>
+        <button data-filter="pendente" aria-pressed="false">Pendentes</button>
+        <button data-filter="mesa" aria-pressed="false">Mesa</button>
+        <button data-filter="piso" aria-pressed="false">Piso</button>
+        <button data-filter="parede" aria-pressed="false">Parede</button>
+      </div>
+    </div>
+    <p class="sr-only" id="shop-status" aria-live="polite"></p>
+    <div class="grid" id="grid"></div>
+    <p class="empty" id="empty" hidden>Nenhuma peça nesta categoria na edição demonstrativa.</p>
+    <p class="disclaimer">Produtos e preços ilustrativos. Imagens geradas por IA para este projeto. Nenhuma compra pode ser realizada.</p>
+  </div>
+</section>
+
+<!-- BENEFÍCIOS -->
+<section class="ben" id="diferenciais" aria-labelledby="ben-title">
+  <div class="wrap ben__grid">
+    <div class="ben__side">
+      <h2 id="ben-title">O que muda quando a luz é <em>feita à mão.</em></h2>
+      <figure class="ben__img">
+        <img src="img/craft.jpg" width="896" height="1200" alt="Mãos de artesão moldando vidro incandescente na ponta de uma cana, em oficina escura" loading="lazy">
+        <figcaption>Atelier fictício · sopro de vidro</figcaption>
+      </figure>
+    </div>
+    <ol class="ben__list">
+      <li class="reveal">
+        <span class="n">01</span>
+        <div><h3>Luz que acolhe</h3><p>Difusores em vidro opalino suavizam o brilho e eliminam o ofuscamento. O resultado é uma luz de 2700K que valoriza a pele, a madeira e o fim do dia.</p></div>
+      </li>
+      <li class="reveal">
+        <span class="n">02</span>
+        <div><h3>Peças únicas por natureza</h3><p>Cada globo é soprado individualmente. Pequenas variações de espessura e bolhas de ar fazem parte do desenho — e tornam cada luminária irrepetível.</p></div>
+      </li>
+      <li class="reveal">
+        <span class="n">03</span>
+        <div><h3>Feito para ser reparado</h3><p>Soquetes, fiações e drivers são modulares e substituíveis. Em vez de descartar, a marca imagina um serviço de manutenção vitalício.</p></div>
+      </li>
+      <li class="reveal">
+        <span class="n">04</span>
+        <div><h3>Projeto de iluminação incluso</h3><p>Em cada compra imaginária, uma consultoria sobre alturas, distâncias e cenas de luz — para que a peça funcione na sua casa, não só na foto.</p></div>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- EDITORIAL -->
+<section class="edit" id="atelier" aria-labelledby="edit-title">
+  <img src="img/editorial.jpg" width="1376" height="768" alt="Sala de jantar verde à noite, com pendentes acesos formando poças de luz dourada sobre a mesa" loading="lazy">
+  <div class="edit__shade" aria-hidden="true"></div>
+  <div class="wrap edit__in">
+    <p class="eyebrow">Manifesto · Aurelo</p>
+    <h2 id="edit-title" class="edit__title">Acender uma luz é <em>decidir</em> como a noite será vivida.</h2>
+    <p class="edit__txt">Imaginamos a Aurelo como um atelier de luz para quem mora devagar: jantares longos, leitura sem pressa, conversas que atravessam a madrugada. Cada peça nasce desse gesto simples — e da vontade de torná-lo bonito.</p>
+    <p class="edit__sig">— Manifesto fictício da marca</p>
+  </div>
+</section>
+
+<!-- DEPOIMENTOS -->
+<section class="testi" id="depoimentos" aria-labelledby="testi-title">
+  <div class="wrap testi__grid">
+    <div>
+      <p class="eyebrow">Relatos de exemplo</p>
+      <h2 id="testi-title">O que <em>diriam</em> sobre a Aurelo.</h2>
+      <p class="disclaimer disclaimer--left">Depoimentos fictícios escritos para demonstração. Não representam clientes reais, e as pessoas citadas não existem.</p>
+      <div class="tabs" role="tablist" aria-label="Escolher depoimento" id="tabs"></div>
+    </div>
+    <figure class="quote" id="quote" aria-live="polite" role="tabpanel"></figure>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq" id="faq" aria-labelledby="faq-title">
+  <div class="wrap faq__grid">
+    <div>
+      <h2 id="faq-title">Perguntas frequentes</h2>
+      <p>Respostas de exemplo sobre como a marca fictícia funcionaria.</p>
+    </div>
+    <div class="acc" id="acc">
+      <div class="acc__item">
+        <h3><button aria-expanded="false" aria-controls="a1" id="q1">Posso comprar uma luminária neste site?<i aria-hidden="true"></i></button></h3>
+        <div class="acc__panel" id="a1" role="region" aria-labelledby="q1"><div><p>Não. A Aurelo é uma marca fictícia e este site é um projeto demonstrativo de design e desenvolvimento. Os botões de compra abrem apenas uma simulação.</p></div></div>
+      </div>
+      <div class="acc__item">
+        <h3><button aria-expanded="false" aria-controls="a2" id="q2">As luminárias funcionariam com dimmer?<i aria-hidden="true"></i></button></h3>
+        <div class="acc__panel" id="a2" role="region" aria-labelledby="q2"><div><p>Na proposta da marca, sim: todos os modelos conectados à rede usariam drivers reguláveis de 1% a 100%, sem tremulação perceptível.</p></div></div>
+      </div>
+      <div class="acc__item">
+        <h3><button aria-expanded="false" aria-controls="a3" id="q3">Como seria a manutenção das peças?<i aria-hidden="true"></i></button></h3>
+        <div class="acc__panel" id="a3" role="region" aria-labelledby="q3"><div><p>Imaginamos componentes modulares: soquete, fiação e fonte de energia podem ser trocados sem substituir o vidro ou o latão.</p></div></div>
+      </div>
+      <div class="acc__item">
+        <h3><button aria-expanded="false" aria-controls="a4" id="q4">Existiria projeto sob medida?<i aria-hidden="true"></i></button></h3>
+        <div class="acc__panel" id="a4" role="region" aria-labelledby="q4"><div><p>Sim, no conceito: pendentes em cluster, alturas especiais e cores de vidro exclusivas, desenvolvidos junto a arquitetos e designers.</p></div></div>
+      </div>
+      <div class="acc__item">
+        <h3><button aria-expanded="false" aria-controls="a5" id="q5">Os preços e prazos são reais?<i aria-hidden="true"></i></button></h3>
+        <div class="acc__panel" id="a5" role="region" aria-labelledby="q5"><div><p>Não. Todos os valores, prazos e especificações são ilustrativos e servem apenas para mostrar como uma vitrine comercial poderia ser apresentada.</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA FINAL -->
+<section class="cta" id="contato" aria-labelledby="cta-title">
+  <div class="glow glow--b" aria-hidden="true"></div>
+  <div class="wrap cta__in">
+    <h2 id="cta-title">Gostou da <em>atmosfera?</em></h2>
+    <p>Esta é uma demonstração do que posso criar para a sua marca: identidade, direção de arte e um site comercial completo. Nenhuma contratação ou compra real é oferecida aqui.</p>
+    <button class="btn btn--accent btn--lg" data-demo="Visita ao showroom fictício">Simular agendamento de visita</button>
+    <small>Simulação local · nenhum dado é enviado</small>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__top">
+      <div>
+        <a href="#inicio" class="logo logo--lg" aria-label="Aurelo — topo">
+          <svg width="30" height="30" viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="12" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M13 1a12 12 0 0 1 0 24z" fill="currentColor"/></svg><span>Aurelo</span>
+        </a>
+        <p>Atelier de Luz — marca fictícia de iluminação autoral.</p>
+      </div>
+      <nav aria-label="Rodapé">
+        <h3>Navegar</h3>
+        <ul><li><a href="#colecao">Coleção</a></li><li><a href="#diferenciais">Diferenciais</a></li><li><a href="#atelier">Atelier</a></li><li><a href="#faq">Dúvidas</a></li></ul>
+      </nav>
+      <div>
+        <h3>Contato demonstrativo</h3>
+        <ul><li>contato@exemplo.invalid</li><li>Showroom imaginário · Rua da Luz, 000</li><li>Sem canais de atendimento reais</li></ul>
+      </div>
+      <div>
+        <h3>Redes (demonstrativas)</h3>
+        <ul><li><span class="muted">Instagram — fictício</span></li><li><span class="muted">Pinterest — fictício</span></li><li><span class="muted">YouTube — fictício</span></li></ul>
+      </div>
+    </div>
+    <div class="footer__bot">
+      <p><strong>Aviso:</strong> projeto demonstrativo de portfólio. A empresa, os produtos, preços, indicadores e depoimentos são fictícios. Imagens geradas por IA.</p>
+      <p>© 2026 Aurelo (fictícia). Nenhum direito real reservado.</p>
+    </div>
+  </div>
+</footer>
+
+<!-- Simulação demonstrativa -->
+<dialog id="demo" aria-labelledby="demo-title">
+  <form method="dialog" id="demo-form" novalidate>
+    <p class="eyebrow">Simulação · sem envio de dados</p>
+    <h2 id="demo-title">Demonstração</h2>
+    <p id="demo-sub" class="demo-sub"></p>
+    <label for="d-name">Nome</label>
+    <input id="d-name" name="name" autocomplete="off" placeholder="Seu nome (não será enviado)">
+    <label for="d-mail">E-mail</label>
+    <input id="d-mail" name="mail" type="email" autocomplete="off" placeholder="voce@exemplo.com">
+    <p class="err" id="d-err" role="alert" hidden>Preencha nome e um e-mail válido para ver a simulação.</p>
+    <div class="dialog__act">
+      <button type="button" class="btn btn--ghost-d" id="d-cancel">Fechar</button>
+      <button type="submit" class="btn btn--accent" id="d-submit">Simular</button>
+    </div>
+  </form>
+  <div class="ok" id="demo-ok" hidden>
+    <p class="eyebrow">Simulação concluída</p>
+    <h2>Nada foi enviado. Nada foi comprado.</h2>
+    <p>Este foi um fluxo de demonstração. Os dados digitados ficaram apenas no seu navegador e foram descartados.</p>
+    <button class="btn btn--accent" id="d-close">Entendi</button>
+  </div>
+</dialog>
+
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
